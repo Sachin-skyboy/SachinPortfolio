@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update with your deployed domain URL
+Sitemap: https://sachinkumar.example/sitemap.xml
