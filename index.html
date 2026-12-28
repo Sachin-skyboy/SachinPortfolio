@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,7 @@
       content="Explore Sachin Kumar's portfolio featuring frontend web development, SEO knowledge, creative design, and independent digital projects."
     />
     <meta name="author" content="Sachin Kumar" />
-    <meta name="theme-color" content="#F8F8F5" />
+    <meta name="theme-color" content="#1B1B1B" />
     <link rel="canonical" href="https://sachinkumar.example/" />
 
     <!-- Open Graph / Social Sharing -->
@@ -32,11 +32,25 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Typography: Manrope (headings) + Inter (body) -->
+    <!-- Restore saved lamp theme before first paint -->
+    <script>
+      try {
+        const saved = localStorage.getItem('sachin-theme')
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved)
+          const meta = document.querySelector('meta[name="theme-color"]')
+          if (meta) meta.setAttribute('content', saved === 'light' ? '#F5F4EF' : '#1B1B1B')
+        }
+      } catch {
+        // ignore storage errors
+      }
+    </script>
+
+    <!-- Typography: Anton + Barlow Condensed (bold template display) + Inter (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
   </head>

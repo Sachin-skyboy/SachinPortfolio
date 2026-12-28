@@ -7,10 +7,8 @@ export function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <a href="#home" className="wordmark">
-              {PROFILE.wordmark}
-              <span className="wordmark-dot" aria-hidden="true">
-                .
-              </span>
+              S<span className="wordmark-accent">A</span>CHIN KUMAR
+              <span className="wordmark-accent">.</span>
             </a>
             <p className="footer-tagline">{PROFILE.tagline}</p>
           </div>

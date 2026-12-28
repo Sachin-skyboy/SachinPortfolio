@@ -318,12 +318,13 @@ export function Projects() {
           className={`section-header reveal${headerVisible ? ' is-visible' : ''}`}
         >
           <p className="section-label">
+            <span className="section-label-square" aria-hidden="true" />
             <span className="section-label-num">03</span>
-            <span className="section-label-sep" aria-hidden="true">/</span>
+            <span aria-hidden="true">/</span>
             <span>SELECTED WORK</span>
           </p>
           <h2 id="projects-heading" className="section-heading">
-            Things I&apos;ve worked on.
+            THINGS <span className="section-heading-muted">I&apos;VE WORKED ON.</span>
           </h2>
         </div>
 

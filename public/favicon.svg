@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#171717" />
+  <rect width="64" height="64" rx="12" fill="#1B1B1B" />
   <text
     x="50%"
     y="54%"
     text-anchor="middle"
     dominant-baseline="middle"
-    font-family="Manrope, Inter, Arial, sans-serif"
-    font-weight="800"
-    font-size="28"
-    letter-spacing="-1.5"
-    fill="#F8F8F5"
+    font-family="Anton, 'Barlow Condensed', Impact, sans-serif"
+    font-weight="700"
+    font-size="30"
+    letter-spacing="0.5"
+    fill="#F5F5F2"
   >SK</text>
-  <circle cx="49" cy="42" r="3.5" fill="#E87532" />
+  <circle cx="51" cy="44" r="3.8" fill="#E25B34" />
 </svg>

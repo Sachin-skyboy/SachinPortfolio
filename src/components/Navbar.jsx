@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { NAV_ITEMS, PROFILE } from '../data/portfolioData'
-import { IconArrowUpRight, IconClose, IconMenu } from './Icons'
+import { IconArrowRight, IconArrowUpRight, IconClose, IconMenu } from './Icons'
+
+const DESKTOP_NAV = NAV_ITEMS.filter((item) => item.id !== 'home')
 
 export function Navbar({ activeSection }) {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -38,15 +40,13 @@ export function Navbar({ activeSection }) {
       <header className={`site-header${isScrolled ? ' is-scrolled' : ''}`}>
         <div className="container nav-inner">
           <a href="#home" className="wordmark" onClick={closeMenu}>
-            {PROFILE.wordmark}
-            <span className="wordmark-dot" aria-hidden="true">
-              .
-            </span>
+            S<span className="wordmark-accent">A</span>CHIN
+            <span className="wordmark-accent">.</span>
           </a>
 
           <nav className="nav-desktop" aria-label="Primary navigation">
             <ul className="nav-links">
-              {NAV_ITEMS.map((item) => {
+              {DESKTOP_NAV.map((item) => {
                 const isActive = activeSection === item.id
                 return (
                   <li key={item.id}>
@@ -61,9 +61,11 @@ export function Navbar({ activeSection }) {
                 )
               })}
             </ul>
-            <a href="#contact" className="nav-cta">
-              <span className="btn-accent-dot" aria-hidden="true" />
-              Let&apos;s Talk
+            <a href="#contact" className="btn-split">
+              <span className="btn-split-icon" aria-hidden="true">
+                <IconArrowRight size={16} />
+              </span>
+              <span className="btn-split-label">Let&apos;s Talk</span>
             </a>
           </nav>
 
@@ -110,7 +112,7 @@ export function Navbar({ activeSection }) {
           <div className="mobile-menu-footer">
             <a
               href="#contact"
-              className="btn btn-primary"
+              className="btn-primary"
               onClick={closeMenu}
             >
               Let&apos;s Talk

@@ -5,6 +5,7 @@ import { Contact } from './components/Contact'
 import { Education } from './components/Education'
 import { Footer } from './components/Footer'
 import { Hero } from './components/Hero'
+import { LampToggle } from './components/LampToggle'
 import { Navbar } from './components/Navbar'
 import { Projects } from './components/Projects'
 import { Skills } from './components/Skills'
@@ -18,8 +19,37 @@ const TRACKED_SECTIONS = [
   'contact',
 ]
 
+function getInitialTheme() {
+  if (typeof window === 'undefined') return 'dark'
+  try {
+    const saved = window.localStorage.getItem('sachin-theme')
+    if (saved === 'light' || saved === 'dark') return saved
+  } catch {
+    // ignore storage access issues
+  }
+  return 'dark'
+}
+
 export function App() {
   const [activeSection, setActiveSection] = useState('home')
+  const [theme, setTheme] = useState(getInitialTheme)
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', theme)
+    const meta = document.querySelector('meta[name="theme-color"]')
+    if (meta) {
+      meta.setAttribute('content', theme === 'light' ? '#F5F4EF' : '#1B1B1B')
+    }
+    try {
+      window.localStorage.setItem('sachin-theme', theme)
+    } catch {
+      // ignore storage access issues
+    }
+  }, [theme])
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
+  }
 
   useEffect(() => {
     const sections = TRACKED_SECTIONS.map((id) =>
@@ -62,6 +92,8 @@ export function App() {
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
+
+      <LampToggle theme={theme} onToggle={toggleTheme} />
 
       <Navbar activeSection={activeSection} />
 

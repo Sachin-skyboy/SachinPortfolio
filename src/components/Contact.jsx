@@ -120,12 +120,13 @@ export function Contact() {
           <div className="contact-left">
             <div className="section-header" style={{ marginBottom: 0 }}>
               <p className="section-label">
+                <span className="section-label-square" aria-hidden="true" />
                 <span className="section-label-num">06</span>
-                <span className="section-label-sep" aria-hidden="true">/</span>
+                <span aria-hidden="true">/</span>
                 <span>CONTACT</span>
               </p>
               <h2 id="contact-heading" className="section-heading">
-                Have something in mind?
+                HAVE SOMETHING <span className="section-heading-muted">IN MIND?</span>
               </h2>
             </div>
 
@@ -347,7 +348,7 @@ export function Contact() {
               )}
 
               <div className="form-submit-row">
-                <button type="submit" className="btn btn-primary">
+                <button type="submit" className="btn-primary">
                   Open Email Draft
                   <IconArrowUpRight size={15} />
                 </button>

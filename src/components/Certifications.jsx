@@ -16,12 +16,13 @@ export function Certifications() {
       >
         <div className="section-header">
           <p className="section-label">
+            <span className="section-label-square" aria-hidden="true" />
             <span className="section-label-num">05</span>
-            <span className="section-label-sep" aria-hidden="true">/</span>
+            <span aria-hidden="true">/</span>
             <span>CERTIFICATIONS</span>
           </p>
           <h2 id="certifications-heading" className="section-heading">
-            Learning and certification.
+            LEARNING &amp; <span className="section-heading-muted">CERTIFICATION.</span>
           </h2>
         </div>
 

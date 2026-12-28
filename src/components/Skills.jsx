@@ -19,12 +19,13 @@ export function Skills() {
       >
         <div className="section-header">
           <p className="section-label">
+            <span className="section-label-square" aria-hidden="true" />
             <span className="section-label-num">02</span>
-            <span className="section-label-sep" aria-hidden="true">/</span>
+            <span aria-hidden="true">/</span>
             <span>EXPERTISE</span>
           </p>
           <h2 id="skills-heading" className="section-heading">
-            Tools I work with.
+            TOOLS <span className="section-heading-muted">I WORK WITH.</span>
           </h2>
         </div>
 
@@ -33,7 +34,7 @@ export function Skills() {
           <article className="skill-primary">
             <div className="skill-cat-meta">
               <p className="skill-cat-tag">
-                <span className="btn-accent-dot" aria-hidden="true" />
+                <span className="section-label-square" aria-hidden="true" />
                 {PRIMARY_SKILL_CATEGORY.label}
               </p>
               <h3 className="skill-cat-title">

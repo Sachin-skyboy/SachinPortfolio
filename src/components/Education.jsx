@@ -16,12 +16,13 @@ export function Education() {
       >
         <div className="section-header">
           <p className="section-label">
+            <span className="section-label-square" aria-hidden="true" />
             <span className="section-label-num">04</span>
-            <span className="section-label-sep" aria-hidden="true">/</span>
+            <span aria-hidden="true">/</span>
             <span>EDUCATION</span>
           </p>
           <h2 id="education-heading" className="section-heading">
-            My academic background.
+            MY ACADEMIC <span className="section-heading-muted">BACKGROUND.</span>
           </h2>
         </div>
 
